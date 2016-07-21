@@ -1,6 +1,6 @@
 Documents:
 * [Connection](Connection) of Cube and Linkit Smart 7688 board
-* [USB console adapter](USB-Console)
+* [USB console adapter](USB-Console-Adapter)
 * [Vibration sensor](Vibration-Sensor)
 * [MRAA pin mappings](https://github.com/sergev/mraa/blob/master/docs/linkit_7688.md) for the Linkit Smart 7688 board
 
