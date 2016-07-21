@@ -1,5 +1,3 @@
-# Vibration Sensor
-
 ![Vibration sensor](https://raw.githubusercontent.com/wiki/sergev/linkit-cube-demo/ky002-module.png)
 
 Vibration sensor is a
