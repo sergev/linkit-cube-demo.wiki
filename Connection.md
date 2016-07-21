@@ -36,6 +36,7 @@ Connection to the Linkit board:
    y2 --|P13        P31|-- ext
         ----------------
 ```
+![Linkit board and connections](https://raw.githubusercontent.com/wiki/sergev/linkit-cube-demo/linkit-board.jpg)
 
 Connection to the Cube board:
 ```
@@ -57,9 +58,4 @@ Connection to the Cube board:
          |
          -------
 ```
-
-References:
-* [Pinout of the Linkit Smart 7688 board](https://github.com/sergev/linkit-cube-demo/raw/master/linkit-pinout.png)
-* [Schematic of the Cube board](https://github.com/sergev/linkit-cube-demo/raw/master/cube-schematic.jpg)
-* [Picture of the Cube board](https://github.com/sergev/linkit-cube-demo/raw/master/cube-board.jpg)
-* [MRAA pin mappings](https://github.com/sergev/mraa/blob/master/docs/linkit_7688.md) for the Linkit Smart 7688 board
+![Connection of the flat cable to the Cube](https://raw.githubusercontent.com/wiki/sergev/linkit-cube-demo/led-cable.jpg)
