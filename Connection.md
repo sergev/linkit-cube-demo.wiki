@@ -1,5 +1,3 @@
-# LED cube connection
-
 The cube is connected to the Linkit Smart 7688 board,
 pins P10, P11, P13, P25-P30. Sensor output is attached to the pin P21.
 
