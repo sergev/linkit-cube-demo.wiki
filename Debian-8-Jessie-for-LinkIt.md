@@ -145,7 +145,7 @@ Connect your board to Wi-Fi network:
 
     uci set wireless.sta.ssid=IMG-Staff-BYOD
     uci set wireless.sta.encryption=psk2
-    uci set wireless.sta.key=IHw1rel3ss
+    uci set wireless.sta.key=xxxxxxxx
     uci set wireless.sta.disabled=0
     uci commit
     wifi
