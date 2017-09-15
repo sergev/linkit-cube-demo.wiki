@@ -1,4 +1,4 @@
-# Create a Debian filesystem image for OpenWRT
+# Create a Debian 8 filesystem image for OpenWRT
 
 Linkit Smart 7688 board can be used as a MIPS-based Linux workstation, for
 generic development tasks. To get access to a console port, you can
