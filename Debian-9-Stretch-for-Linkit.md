@@ -131,6 +131,8 @@ Connect your board to Wi-Fi network:
 
 To start a shell in a new Debian environment, use this script:
 
+    mkswap /dev/mmcblk0p2
+    swapon /dev/mmcblk0p2
     mount /dev/mmcblk0p1 /mnt
     mount --bind /dev /mnt/dev
     mount --bind /proc /mnt/proc
