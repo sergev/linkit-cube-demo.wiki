@@ -46,11 +46,6 @@ a minimal set of installed packages:
 
     sudo multistrap -a mipsel -d debian -f multistrap.conf
 
-Put ftp.us.debian.org public key to a destination directory:
-
-    sudo rm debian/etc/apt/trusted.gpg.d/*
-    sudo cp /etc/apt/trusted.gpg debian/etc/apt
-
 Add a default Google DNS resolver:
 
     sudo bash -c "echo nameserver 8.8.8.8 > debian/etc/resolv.conf"
