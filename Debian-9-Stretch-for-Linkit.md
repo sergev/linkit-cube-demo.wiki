@@ -66,6 +66,8 @@ Edit file debian/root/.bashrc and add the following lines to it:
 Check that a minimal filesystem works as expected:
 
     sudo chroot debian /bin/bash    -- start a shell in a new root filesystem
+    echo 'en_US.UTF-8 UTF-8' > /etc/locale.gen
+    locale-gen
     apt-get update                  -- check network access to Debian repository
     apt-get clean
     exit                            -- exit from chroot shell
@@ -75,7 +77,7 @@ Pack the root directory into a single tarball:
     (cd debian; sudo tar cvzf ../debian.tgz .)
     sudo chown $USER debian.tgz
 
-The size of resulting file will be about 70 Mbytes.
+The size of resulting file will be about 47 Mbytes.
 A resulting image is available for download here: ftp://ftp.vak.ru/unix/debian-stretch-mini.tgz
 
 Create an empty Linux partition on SD card.
