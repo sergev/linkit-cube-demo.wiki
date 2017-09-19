@@ -89,32 +89,12 @@ Create an empty Linux partition on SD card.
 Typically, a clean FS card contains a single partition of type FAT32.
 Use fdisk to change the partition type to Linux and create empty filesystem:
 
-    $ sudo fdisk /dev/mmcblk0
-    [sudo] password for vak:
-
-    Welcome to fdisk (util-linux 2.25.2).
-    Changes will remain in memory only, until you decide to write them.
-    Be careful before using the write command.
-
-    Command (m for help): t
-    Selected partition 1
-    Hex code (type L to list all codes): 83
-    Changed type of partition 'W95 FAT32 (LBA)' to 'Linux'.
-
-    Command (m for help): q
-
-    $ sudo mke2fs /dev/mmcblk0p1
-    mke2fs 1.42.12 (29-Aug-2014)
-    /dev/mmcblk0p1 contains a vfat file system
-    Proceed anyway? (y,n) y
-    Creating filesystem with 3910400 4k blocks and 979200 inodes
-    Filesystem UUID: 5f608995-ebf9-4d47-a760-53298b013ce7
-    Superblock backups stored on blocks:
-        32768, 98304, 163840, 229376, 294912, 819200, 884736, 1605632, 2654208
-
-    Allocating group tables: done
-    Writing inode tables: done
-    Writing superblocks and filesystem accounting information: done
+    sudo umount /dev/mmcblk0p1
+    sudo sfdisk /dev/mmcblk0 << EOF
+    /dev/mmcblk0p2 : size=512M, type=82
+    /dev/mmcblk0p1 : type=83, bootable
+    EOF
+    sudo mke2fs /dev/mmcblk0p1
 
 Install the debian package into the SD card:
 
