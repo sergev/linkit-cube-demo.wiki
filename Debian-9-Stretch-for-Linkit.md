@@ -36,6 +36,8 @@ Create a file multistrap.conf and put the following lines to it:
 
 Fetch a public key for Debian 9/stretch:
 
+    gpg --keyserver pgpkeys.mit.edu --recv-key 8B48AD6246925553
+    gpg -a --export 8B48AD6246925553 | sudo apt-key add -
     gpg --keyserver pgpkeys.mit.edu --recv-key E0B11894F66AEC98
     gpg -a --export E0B11894F66AEC98 | sudo apt-key add -
     gpg --keyserver pgpkeys.mit.edu --recv-key EDA0D2388AE22BA9
