@@ -79,8 +79,8 @@ Pack the root directory into a single tarball:
     (cd debian; sudo tar cvzf ../debian.tgz .)
     sudo chown $USER debian.tgz
 
-The size of resulting file will be about 47 Mbytes.
-A resulting image is available for download here: ftp://ftp.vak.ru/unix/debian-stretch-mini.tgz
+The size of resulting file will be about 78 Mbytes.
+A resulting image is available for download here: http://ftp.vak.ru/pub/unix/debian-stretch-mini.tgz
 
 Create an empty Linux partition on SD card.
 Typically, a clean FS card contains a single partition of type FAT32.
@@ -96,7 +96,7 @@ Use fdisk to change the partition type to Linux and create empty filesystem:
 Install the debian package into the SD card:
 
     sudo mount /dev/mmcblk0p1 /mnt
-    sudo tar xvzf debian.tgz -C /mnt
+    sudo tar xvzf debian-stretch-mini.tgz -C /mnt
     sudo umount /mnt
 
 
